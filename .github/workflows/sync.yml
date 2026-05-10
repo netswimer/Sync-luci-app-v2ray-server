@@ -18,7 +18,7 @@ jobs:
 
       - name: Clone upstream repo
         run: |
-          git clone https://github.com/kiddin9/kwrt-packages.git upstream-kwrt-temp  # 改个临时名字，避免冲突
+          git clone https://github.com/kiddin9/op-packages.git upstream-kwrt-temp  # 改个临时名字，避免冲突
 
       - name: Sync luci-app-v2ray-server directory
         run: |
